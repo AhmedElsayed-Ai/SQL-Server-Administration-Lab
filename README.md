@@ -33,6 +33,11 @@ The academic lab covers the following administration workflows. The original 25-
 - Exported snapshot replication status and verified synchronized principal/mirror states from both instance reports.
 - Configured SQL Agent monitoring alerts and collected a Windows Performance Monitor baseline.
 
+- Configured scheduled full backups, index maintenance and database integrity checks.
+- Observed a merge replication upload of one sample insert with zero conflicts; completed a Database Engine Tuning Advisor analysis with no estimated performance gain.
+
+See [reviewed screenshot findings](docs/screenshot-findings.md) for details and limitations.
+
 ## Available project evidence
 
 - An original T-SQL recovery test script that selects the latest full backup, creates a transaction log backup and restores to a separate test database. It includes database integrity and record-count checks.
@@ -46,4 +51,4 @@ The lab develops practical understanding of database-dependent enterprise applic
 
 ## Notes
 
-This is an academic lab, not a production deployment. The recovery script is specific to the original lab configuration; it is not a universal recovery procedure or proof of zero data loss. Additional screenshots and outputs will be included only after review for accuracy, privacy and permission to publish. No credentials or course assignment documents are included.
+This is an academic lab with simulated training data, not a production deployment. The recovery script is specific to the original lab configuration; it is not a universal recovery procedure or proof of zero data loss. Additional screenshots and outputs will be included only after review for accuracy, privacy and permission to publish. No credentials or course assignment documents are included.
