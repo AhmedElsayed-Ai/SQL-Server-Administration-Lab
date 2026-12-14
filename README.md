@@ -105,3 +105,7 @@ This project demonstrates practical familiarity with SQL-backed applications: se
 This is an academic project with simulated data, not production experience. Scripts use lab-specific paths and settings and have not been independently rerun for this portfolio. A complete transaction log backup chain is required for reliable recovery. The evidence does not establish successful execution of every scheduled job or delivery of every alert. Legacy database mirroring and course-mandated shrink tasks are documented for educational purposes, not recommended as default production practices.
 
 The original submission archive was reviewed; raw credential hashes, database backups, traces, unreviewed record exports and course instructions are excluded. Original screenshots and PDFs are included as selected evidence.
+
+## Published evidence index
+
+[View every published PDF and PNG, with file sizes and integrity hashes](docs/published-evidence-index.md). The index links directly to the retained evidence files.
