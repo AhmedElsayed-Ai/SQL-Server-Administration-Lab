@@ -15,7 +15,7 @@ A hands-on database infrastructure project completed in a virtual lab for the Ma
 
 ## Project scope
 
-The academic lab covers the following administration workflows. The evidence inventory below distinguishes available artifacts from tasks whose final results still need to be reviewed.
+The academic lab covers the following administration workflows. The original 25-file submission archive was reviewed, and the evidence inventory distinguishes verified configuration from unverified execution results.
 
 | Area | Topics |
 | --- | --- |
@@ -23,14 +23,22 @@ The academic lab covers the following administration workflows. The evidence inv
 | Database administration | Database files, schemas, tables, logins and permissions |
 | Availability and maintenance | Full and transaction log backups, restore testing, maintenance plans, integrity checks |
 | Monitoring | Performance Data Warehouse, server activity, disk usage and query statistics |
-| Replication and diagnostics | Snapshot and merge replication, log shipping, SQL Server Profiler, Database Engine Tuning Advisor and alerts |
+| Replication and diagnostics | Snapshot and merge replication, database mirroring, log shipping, SQL Server Profiler, Database Engine Tuning Advisor and alerts |
+
+## Selected findings
+
+- Configured two SQL Server instances with running Database Engine and SQL Server Agent services.
+- Separated database data and transaction log storage; configured a clustered primary key and two nonclustered indexes.
+- Configured granular table permissions and a database-level DDL trigger in the lab.
+- Exported snapshot replication status and verified synchronized principal/mirror states from both instance reports.
+- Configured SQL Agent monitoring alerts and collected a Windows Performance Monitor baseline.
 
 ## Available project evidence
 
 - An original T-SQL recovery test script that selects the latest full backup, creates a transaction log backup and restores to a separate test database. It includes database integrity and record-count checks.
 - Three generated SQL Server monitoring reports dated December 13, 2026: Disk Usage Summary, Query Statistics History and Server Activity History.
 
-See [evidence overview](docs/evidence-overview.md) and [database recovery script](scripts/database-restore-test.sql).
+See [evidence overview](docs/evidence-overview.md), [database recovery script](scripts/database-restore-test.sql), [DDL trigger](scripts/prevent-table-drop.sql) and [integrity check](scripts/database-integrity-check.sql).
 
 ## Relevance to IT and application support
 
