@@ -1,20 +1,25 @@
 # Evidence overview
 
-## Available artifacts reviewed
+Reviewed against the original 25-file academic submission archive dated December 13, 2026. The following is a privacy-safe summary of actual artifacts, not a copy of the assignment instructions or raw report contents.
 
-| Artifact | What it documents |
+| Evidence | Verified observation |
 | --- | --- |
-| Database recovery T-SQL script | Latest full-backup selection, transaction log backup, restore into a separate database, DBCC CHECKDB and employee record-count comparison. Script existence is confirmed; execution output has not yet been included. |
-| Disk Usage Summary | Report generated December 13, 2026; database and transaction log disk usage and growth history. |
-| Query Statistics History | Report generated December 13, 2026; query execution statistics and ranking by performance metrics such as CPU and I/O. |
-| Server Activity History | Report generated December 13, 2026; resource consumption and server activity. The report indicates the collection set was running. |
+| Server and SQL Agent service reports | Default and named SQL Server instances and their Agent services were running with automatic startup; Database Mail account and operator were configured. Actual delivery was not tested by these reports. |
+| Database configuration | Data and log files were placed on separate lab volumes. A nine-column employee table contained 14 sample records, one clustered primary key and two nonclustered indexes. |
+| Access control | SQL logins and database users were configured; one role/account received SELECT, and another received INSERT, UPDATE and DELETE permissions on the employee table. |
+| Snapshot replication | Publication monitor output recorded a snapshot publication with one subscription. |
+| Database mirroring | Principal and mirror reports both recorded SYNCHRONIZED state with FULL safety level. Legacy mirroring is a lab exercise, not a new production HA recommendation. |
+| Secondary instance | Reports showed a second running instance with separate data and log paths and HeadOffice and BranchOffice databases. |
+| SQL Agent alerts | Export contained 21 alerts, including configured alerts for deadlocks, memory grants pending, connections, offline databases, database failures, log shipping failures and replication agent failure. Notification delivery is not established. |
+| Performance monitoring | The submission includes Disk Usage Summary, Server Activity History and Query Statistics History reports; a Windows Performance Monitor baseline contains CPU, memory, disk and SQL Server counters. |
+| Recovery and maintenance | Original backup file and scripts for recovery, integrity checking and repair, and prevention of accidental table deletion were present. Script execution outcomes are not independently verified by script contents. |
 
-## Evidence pending review
+## Included scripts
 
-The original academic project also specifies maintenance plans, security permissions, integrity checks, replication, log shipping, performance traces and alert configuration. These are project scope items, not individually verified completion claims in this portfolio.
+- [Restore test](../scripts/database-restore-test.sql): separate test database, full and log backup recovery and integrity/record-count checks. The backup chain must be validated; one log backup may not cover all intermediate backups.
+- [DDL trigger](../scripts/prevent-table-drop.sql): lab example blocking DROP_TABLE for a designated database user. It is not a substitute for least-privilege permissions.
+- [Integrity check](../scripts/database-integrity-check.sql): DBCC CHECKDB, controlled single-user maintenance, REPAIR_REBUILD and restoration of multi-user access. Safety notes added for portfolio use.
 
-Raw PDF exports, backup files, screenshots and query outputs are not included yet. They must be checked for sensitive information and publication permissions before upload.
+## Evidence not included
 
-## Recovery script limitations
-
-The script is preserved from the academic lab. It uses fixed database names, file paths and logical file names; it requires matching lab configuration and a valid backup chain. A single log backup might not bridge all intervening log backups. Test only in an authorized non-production environment and validate recovery results before relying on it.
+The archive also contains five screenshots, a SQL Profiler trace, raw report exports, a database backup and a bulk-data file. Raw reports contain login password hashes, internal account details and sample employee data; these and other unreviewed binaries are deliberately excluded. Screenshot content and log shipping/merge replication execution results require further visual or output review before claiming success. No course instructions, credentials, hashes or employee records have been copied here.
