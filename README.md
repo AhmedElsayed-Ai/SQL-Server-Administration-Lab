@@ -1,2 +1,41 @@
-# SQL-Server-Administration-Lab
-Hands-on academic project covering Microsoft SQL Server, SSMS, database administration, reporting, configuration, and technical troubleshooting.
+# SQL Server 2025 Administration & Monitoring Lab
+
+**Ahmed Elsayed | Academic IT Portfolio | December 2026**
+
+## Overview
+
+A hands-on database infrastructure project completed in a virtual lab for the Managing Infrastructure Services course at triOS College. The project focuses on SQL Server administration, application infrastructure, database recovery and performance monitoring rather than application development.
+
+## Lab environment
+
+- Windows Server 2025 virtual machine
+- Microsoft SQL Server 2025 Database Engine
+- SQL Server Management Studio (SSMS)
+- T-SQL, SQL Server Agent and Windows administration tools
+
+## Project scope
+
+The academic lab covers the following administration workflows. The evidence inventory below distinguishes available artifacts from tasks whose final results still need to be reviewed.
+
+| Area | Topics |
+| --- | --- |
+| Installation and connectivity | SQL Server instances, authentication, TCP/IP, service configuration |
+| Database administration | Database files, schemas, tables, logins and permissions |
+| Availability and maintenance | Full and transaction log backups, restore testing, maintenance plans, integrity checks |
+| Monitoring | Performance Data Warehouse, server activity, disk usage and query statistics |
+| Replication and diagnostics | Snapshot and merge replication, log shipping, SQL Server Profiler, Database Engine Tuning Advisor and alerts |
+
+## Available project evidence
+
+- An original T-SQL recovery test script that selects the latest full backup, creates a transaction log backup and restores to a separate test database. It includes database integrity and record-count checks.
+- Three generated SQL Server monitoring reports dated December 13, 2026: Disk Usage Summary, Query Statistics History and Server Activity History.
+
+See [evidence overview](docs/evidence-overview.md) and [database recovery script](scripts/database-restore-test.sql).
+
+## Relevance to IT and application support
+
+The lab develops practical understanding of database-dependent enterprise applications, including service availability, connectivity, authentication, recovery workflows, monitoring and technical troubleshooting.
+
+## Notes
+
+This is an academic lab, not a production deployment. The recovery script is specific to the original lab configuration; it is not a universal recovery procedure or proof of zero data loss. Additional screenshots and outputs will be included only after review for accuracy, privacy and permission to publish. No credentials or course assignment documents are included.
