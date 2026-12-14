@@ -109,3 +109,9 @@ The original submission archive was reviewed; raw credential hashes, database ba
 ## Published evidence index
 
 [View every published PDF and PNG, with file sizes and integrity hashes](docs/published-evidence-index.md). The index links directly to the retained evidence files.
+
+## Languages, tools and evidence status
+
+**Languages and file formats:** T-SQL (SQL Server), Mermaid, Markdown.
+
+Three historical T-SQL scripts; 3 PDF reports and 5 PNG screenshots linked through the evidence index. Recovery and repair scripts require lab-specific safeguards; actual restore and alert delivery not verified.
