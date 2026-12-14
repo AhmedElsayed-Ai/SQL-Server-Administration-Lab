@@ -20,6 +20,14 @@ Reviewed against the original 25-file academic submission archive dated December
 - [DDL trigger](../scripts/prevent-table-drop.sql): lab example blocking DROP_TABLE for a designated database user. It is not a substitute for least-privilege permissions.
 - [Integrity check](../scripts/database-integrity-check.sql): DBCC CHECKDB, controlled single-user maintenance, REPAIR_REBUILD and restoration of multi-user access. Safety notes added for portfolio use.
 
+## Report text extracts
+
+- [Disk Usage Summary](../reports/disk-usage-summary.md)
+- [Query Statistics History](../reports/query-statistics-history.md)
+- [Server Activity History](../reports/server-activity-history.md)
+
+These are extracted text, not the original PDFs; graphical data is not reproduced.
+
 ## Evidence not included
 
-The archive also contains five screenshots, a SQL Profiler trace, raw report exports, a database backup and a bulk-data file. Raw reports contain login password hashes, internal account details and sample employee data; these and other unreviewed binaries are deliberately excluded. Screenshot content and log shipping/merge replication execution results require further visual or output review before claiming success. No course instructions, credentials, hashes or employee records have been copied here.
+The archive also contains five screenshots, a SQL Profiler trace, raw report exports, a database backup and a bulk-data file. Raw reports contain login password hashes, internal account details and sample employee data; these and other unreviewed binaries are deliberately excluded. [Screenshot findings](screenshot-findings.md) now document the reviewed images. Log shipping results and final merge replication completion still require further evidence. No course instructions, credentials, hashes or employee records have been copied here.
