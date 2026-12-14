@@ -26,8 +26,8 @@ Reviewed against the original 25-file academic submission archive dated December
 - [Query Statistics History](../reports/query-statistics-history.md)
 - [Server Activity History](../reports/server-activity-history.md)
 
-These are extracted text, not the original PDFs; graphical data is not reproduced.
+These links are text extracts. The corresponding original PDFs with charts are linked in the [project overview](../README.md).
 
-## Evidence not included
+## Selected original evidence and excluded artifacts
 
-The archive also contains five screenshots, a SQL Profiler trace, raw report exports, a database backup and a bulk-data file. Raw reports contain login password hashes, internal account details and sample employee data; these and other unreviewed binaries are deliberately excluded. [Screenshot findings](screenshot-findings.md) now document the reviewed images. Log shipping results and final merge replication completion still require further evidence. No course instructions, credentials, hashes or employee records have been copied here.
+The five original screenshots and three original monitoring PDFs are now included in the repository. The archive also contains a SQL Profiler trace, raw report exports, a database backup and a bulk-data file. Raw reports contain login password hashes, internal account details and sample employee data; these and other unreviewed binaries are deliberately excluded. [Screenshot findings](screenshot-findings.md) now document the reviewed images. Log shipping results and final merge replication completion still require further evidence. No course instructions, credentials, hashes or employee records have been copied here.
