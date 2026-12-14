@@ -92,6 +92,10 @@ Generated on December 13, 2026. The original reports preserve the charts and for
 | [Evidence overview](docs/evidence-overview.md) | Verified observations and evidence limitations |
 | [Screenshot findings](docs/screenshot-findings.md) | Explanation of the five original screenshots |
 
+## Troubleshooting and recovery validation
+
+[SQL Server support runbook](docs/troubleshooting-and-recovery.md) covers connection failures, permissions, backup chains, Agent jobs, replication and performance. The original maintenance and recovery scripts are lab-only examples; validate the complete backup chain and plan downtime before any repair operation.
+
 ## Relevance to enterprise application support
 
 This project demonstrates practical familiarity with SQL-backed applications: service and database availability, authentication and permissions, maintenance scheduling, backup recovery workflows, performance diagnostics and technical documentation.
