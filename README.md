@@ -41,7 +41,12 @@ See [reviewed screenshot findings](docs/screenshot-findings.md) for details and 
 ## Available project evidence
 
 - An original T-SQL recovery test script that selects the latest full backup, creates a transaction log backup and restores to a separate test database. It includes database integrity and record-count checks.
-- Three generated SQL Server monitoring reports dated December 13, 2026: Disk Usage Summary, Query Statistics History and Server Activity History.
+- Three SQL Server monitoring reports generated December 13, 2026, available as text extracts from the original PDF exports:
+  - [Disk Usage Summary](reports/disk-usage-summary.md)
+  - [Query Statistics History](reports/query-statistics-history.md)
+  - [Server Activity History](reports/server-activity-history.md)
+
+The text extracts preserve available report values but do not reproduce the original PDF graphs or layout.
 
 See [evidence overview](docs/evidence-overview.md), [database recovery script](scripts/database-restore-test.sql), [DDL trigger](scripts/prevent-table-drop.sql) and [integrity check](scripts/database-integrity-check.sql).
 
