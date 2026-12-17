@@ -2,6 +2,8 @@
 
 **Ahmed Elsayed** · Academic IT Portfolio · triOS College · December 2026
 
+[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed-ai.github.io/AhmedElsayed-Ai/)
+
 A hands-on enterprise database infrastructure lab focused on Microsoft SQL Server administration, application support, access management, recovery, availability and performance monitoring. Built in a virtual Windows Server environment using simulated training data.
 
 ## Project at a glance
